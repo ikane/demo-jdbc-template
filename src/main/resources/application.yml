@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:db2://localhost:50000/TESTDB
+    username: db2inst1
+    password: password
+    driver-class-name: com.ibm.db2.jcc.DB2Driver
+#spring:
+#  datasource:
+#    url: jdbc:h2:mem:testdb;MODE=DB2
+#    driver-class-name: org.h2.Driver
+#    username: sa
+#    password:
+#  sql:
+#    init:
+#      mode: always
